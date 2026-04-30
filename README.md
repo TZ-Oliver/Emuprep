@@ -1,4 +1,4 @@
-# emuprep
+# Emuprep
 
 A single-file Python tool that takes a messy folder of PS1, Saturn, or other disc-based console ROMs and turns it into a clean, emulator-ready library in one shot.
 
